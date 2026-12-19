@@ -32,12 +32,21 @@
     more.textContent = `Show all ${found.length} projects`;
     if (announce) status.textContent = `Showing ${shown.size} of ${found.length} projects`;
   };
-  filters.forEach(b => b.addEventListener('click', () => {
-    filter = b.dataset.filter;
+  const setFilter = name => {
+    filter = name;
     expanded = false;
-    filters.forEach(x => x.setAttribute('aria-pressed', x === b));
+    filters.forEach(x => x.setAttribute('aria-pressed', x.dataset.filter === name));
     render(true);
+  };
+  filters.forEach(b => b.addEventListener('click', () => setFilter(b.dataset.filter)));
+
+  /* Service cards: show matching photos, or pre-select the service on the quote form */
+  $$('[data-show]').forEach(a => a.addEventListener('click', () => {
+    setFilter(a.dataset.show);
+    const row = $('.filters'), on = $('[aria-pressed="true"]', row);
+    row.scrollLeft = on.offsetLeft - row.offsetLeft - 20;
   }));
+  $$('[data-service]').forEach(a => a.addEventListener('click', () => { $('#f-service').value = a.dataset.service; }));
   more.addEventListener('click', () => {
     const next = matches()[FIRST];
     expanded = true;
