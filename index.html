@@ -80,6 +80,8 @@
           <a class="btn" href="#quote">Get a Free Quote</a>
           <a class="btn btn-ghost" href="#gallery">View Our Work</a>
         </div>
+        <!-- Google rating: update the score and count when they change. -->
+        <a class="rating" href="https://maps.google.com/maps?cid=9937182232321448324" target="_blank" rel="noopener"><span class="rating-stars" aria-hidden="true">★★★★★</span> <strong>4.6</strong> on Google from 7 reviews</a>
       </div>
       <figure class="hero-photo">
         <picture>
@@ -228,7 +230,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2>What our customers say</h2>
-        <p>Excerpts from our Google reviews.</p>
+        <p>Rated 4.6 out of 5 on Google from 7 reviews. Here are a few of them.</p>
       </div>
       <!-- Real Google reviews. To swap one, replace the quote and the name. Keep the wording exactly as the customer wrote it. -->
       <div class="reviews">
@@ -261,13 +263,13 @@
         <a class="big-phone" href="tel:+61402665136">0402 665 136</a>
       </div>
       <!-- FORMSPREE: quote requests go to the "Website quote requests" form in your Formspree account. -->
-      <form id="quote-form" action="https://formspree.io/f/mvkrbjva" method="POST">
+      <form id="quote-form" action="https://formspree.io/f/mvkrbjva" method="POST" enctype="multipart/form-data" novalidate>
         <input type="hidden" name="_subject" value="New quote request from the website">
         <div class="trap" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
         <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
         <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
-        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-        <div class="field"><label for="f-suburb">Suburb</label><input id="f-suburb" name="suburb" type="text" autocomplete="address-level2" required></div>
+        <div class="field"><label for="f-email">Email <span class="opt">(optional)</span></label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+        <div class="field"><label for="f-suburb">Suburb <span class="opt">(optional)</span></label><input id="f-suburb" name="suburb" type="text" autocomplete="address-level2"></div>
         <div class="field wide"><label for="f-service">Service needed</label>
           <select id="f-service" name="service" required>
             <option value="">Choose a service</option>
@@ -281,7 +283,8 @@
             <option>Commercial Tiling</option>
             <option>Something else</option>
           </select></div>
-        <div class="field wide"><label for="f-details">Project details</label><textarea id="f-details" name="details" rows="5" aria-describedby="f-hint" required></textarea><p class="hint" id="f-hint">Rough size, tile type if you know it, and when you'd like to start.</p></div>
+        <div class="field wide"><label for="f-details">Project details <span class="opt">(optional)</span></label><textarea id="f-details" name="details" rows="5" aria-describedby="f-hint"></textarea><p class="hint" id="f-hint">Rough size, tile type if you know it, and when you'd like to start.</p></div>
+        <div class="field wide"><label for="f-photos">Photos of the area <span class="opt">(optional)</span></label><input id="f-photos" name="photos" type="file" accept="image/*" multiple aria-describedby="f-photos-hint"><p class="hint" id="f-photos-hint">Up to 5 photos. They help us price smaller jobs without a visit.</p></div>
         <div class="wide"><button class="btn" type="submit">Get a Free Quote</button><p class="form-status" id="form-status" role="status"></p></div>
       </form>
     </div>
