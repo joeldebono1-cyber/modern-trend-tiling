@@ -7,11 +7,9 @@ Plain HTML, CSS and JavaScript. There is nothing to install or build.
 - `js/main.js`: menu, gallery, lightbox and quote form
 - `images/`: web-sized photos and the logo
 
-## Connect the quote form
-1. Create a form at formspree.io and copy its ID.
-2. In `index.html`, replace `YOUR_FORM_ID` with that ID.
-
-Until then, the form opens the visitor's email app with the details filled in.
+## Quote form
+Requests go to the "Website quote requests" form at formspree.io (ID `mvkrbjva`), which emails them to the business.
+To use a different form, change the ID in the `<form>` tag in `index.html`.
 
 ## Publish with GitHub Pages
 Push this folder to a repository, then go to Settings > Pages and deploy from the `main` branch, root folder.
