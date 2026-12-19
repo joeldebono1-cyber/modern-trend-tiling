@@ -18,16 +18,27 @@
     if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
   });
 
-  /* Gallery filter. Shows the first 12 until "Show all" is pressed. */
+  /* Gallery: one card per job. A filter shows the jobs that have a matching photo,
+     with the first matching photo as the card's cover. Shows the first 12 until "Show all" is pressed. */
   const FIRST = 12;
   const items = $$('#gallery-grid li'), filters = $$('.filters button');
   const more = $('#gallery-more'), status = $('#gallery-status');
+  items.forEach(li => { li.photos = JSON.parse(li.dataset.photos); });
   let filter = 'all', expanded = false;
-  const matches = () => items.filter(li => filter === 'all' || li.dataset.cat.split(' ').includes(filter));
+  const fits = p => filter === 'all' || p.cat.split(' ').includes(filter);
+  const matches = () => items.filter(li => li.photos.some(fits));
+  const setCover = li => {
+    const p = li.photos.find(fits) || li.photos[0];
+    const img = $('img', li), base = `images/gallery/${p.src}`;
+    if (img.getAttribute('src') === `${base}-800.jpg`) return;
+    $('source', li).srcset = `${base}-480.avif 480w, ${base}-800.avif 800w`;
+    img.src = `${base}-800.jpg`;
+    img.alt = p.alt;
+  };
   const render = announce => {
     const found = matches();
     const shown = new Set(expanded ? found : found.slice(0, FIRST));
-    items.forEach(li => { li.hidden = !shown.has(li); });
+    items.forEach(li => { li.hidden = !shown.has(li); if (!li.hidden) setCover(li); });
     more.hidden = shown.size === found.length;
     more.textContent = `Show all ${found.length} projects`;
     if (announce) status.textContent = `Showing ${shown.size} of ${found.length} projects`;
@@ -55,24 +66,26 @@
   });
   render();
 
-  /* Lightbox. Steps through every photo in the current filter. */
+  /* Lightbox. Steps through every photo of the job that was tapped, starting at its cover. */
   const box = $('#lightbox'), img = $('#lb-img');
   let list = [], at = 0;
   const show = i => {
     at = (i + list.length) % list.length;
-    const thumb = $('img', list[at]);
-    const base = thumb.getAttribute('src').replace(/-800\.jpg$/, '');
+    const p = list[at], base = `images/gallery/${p.src}`;
     img.onerror = () => { img.onerror = null; img.src = `${base}-800.jpg`; };
     img.src = `${base}-1440.avif`;
-    img.alt = thumb.alt;
-    $('#lb-cap').textContent = thumb.alt;
+    img.alt = p.alt;
+    $('#lb-cap').textContent = p.alt;
     $('#lb-count').textContent = `${at + 1} of ${list.length}`;
+    const single = list.length < 2;
+    $('.lb-prev').hidden = single;
+    $('.lb-next').hidden = single;
   };
   $('#gallery-grid').addEventListener('click', e => {
     const li = e.target.closest('button')?.closest('li');
     if (!li) return;
-    list = matches();
-    show(list.indexOf(li));
+    list = li.photos;
+    show(Math.max(0, list.findIndex(fits)));
     box.showModal();
     document.documentElement.style.overflow = 'hidden';
   });

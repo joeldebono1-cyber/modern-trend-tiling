@@ -103,6 +103,8 @@ button { cursor: pointer; }
 .gallery button { display: block; width: 100%; padding: 0; border: 0; background: none; text-align: left; cursor: zoom-in; }
 .gallery img { width: 100%; aspect-ratio: 1; object-fit: cover; background: var(--grey); transition: filter .2s; }
 .gallery button:hover img { filter: brightness(1.08); }
+.gallery button { position: relative; }
+.count { position: absolute; top: .5rem; right: .5rem; padding: .2rem .55rem; background: rgb(28 32 34 / .82); color: #fff; font-size: .8rem; font-weight: 600; }
 .cap { display: block; padding: .6rem .5rem 0 .25rem; font-size: .9rem; line-height: 1.4; color: var(--muted); }
 .cap strong { display: block; color: var(--charcoal); font-weight: 600; font-size: 1rem; }
 #gallery-more { margin-top: 2.5rem; width: 100%; }
@@ -159,6 +161,7 @@ form .btn { width: 100%; }
 .lightbox img { width: 100%; aspect-ratio: 1; object-fit: contain; }
 .lightbox figcaption { display: flex; justify-content: space-between; gap: 1.5rem; padding-top: .9rem; }
 #lb-count { flex: none; color: var(--grey); }
+.lb-btn[hidden] { display: none; }
 .lb-btn { position: absolute; z-index: 1; display: grid; place-items: center; width: 48px; height: 48px; border: 0; background: rgb(28 32 34 / .75); color: #fff; }
 .lb-btn:hover { color: var(--orange); }
 .lb-btn svg { width: 26px; fill: none; stroke: currentColor; stroke-width: 2; }
