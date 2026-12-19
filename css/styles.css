@@ -66,8 +66,9 @@ button { cursor: pointer; }
 .hero-copy p { margin-top: 1.1rem; max-width: 34rem; color: var(--offwhite); font-size: 1.125rem; }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
 .actions .btn { flex: 1 1 auto; padding-inline: 1rem; white-space: nowrap; }
-.rating { display: inline-flex; align-items: center; gap: .5rem; margin-top: 1.25rem; padding-block: .4rem; color: var(--offwhite); text-decoration: none; }
-.rating:hover { color: #fff; text-decoration: underline; text-decoration-color: var(--orange); }
+.rating { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .5rem; margin-top: 1.25rem; color: var(--offwhite); font-size: 1rem !important; }
+.rating a { padding-block: .4rem; color: inherit; text-decoration: none; }
+.rating a:hover { color: #fff; text-decoration: underline; text-decoration-color: var(--orange); }
 .rating strong { color: #fff; font-weight: 600; }
 .rating-stars { color: var(--orange); letter-spacing: .1em; }
 .hero-photo { position: relative; margin-inline: -1.25rem; }
