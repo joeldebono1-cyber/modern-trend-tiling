@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="css/styles.css?v=3">
+<link rel="stylesheet" href="css/styles.css?v=4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -55,6 +55,7 @@
     <nav class="site-nav" id="site-nav" aria-label="Main">
       <a href="#services">Services</a>
       <a href="#gallery">Our work</a>
+      <a href="#process">How it works</a>
       <a href="#why-us">Why us</a>
       <a href="#reviews">Reviews</a>
       <a class="nav-phone" href="tel:+61402665136">0402 665 136</a>
@@ -81,7 +82,7 @@
           <a class="btn btn-ghost" href="#gallery">View Our Work</a>
         </div>
         <!-- Ratings: update the Google score, Facebook figure and total count when they change. -->
-        <p class="rating"><span class="rating-stars" aria-hidden="true">★★★★★</span> <a href="https://maps.google.com/maps?cid=9937182232321448324" target="_blank" rel="noopener"><strong>4.6</strong> on Google</a> <span aria-hidden="true">·</span> <a href="https://www.facebook.com/moderntrendtiling/reviews" target="_blank" rel="noopener"><strong>100%</strong> recommend on Facebook</a> <span aria-hidden="true">·</span> 13 reviews</p>
+        <p class="rating"><span class="rating-stars" aria-hidden="true">★★★★★</span> <a href="https://maps.google.com/maps?cid=9937182232321448324" target="_blank" rel="noopener"><strong>4.6</strong> on Google</a> <span aria-hidden="true">·</span> <a href="https://www.facebook.com/moderntrendtiling/reviews" target="_blank" rel="noopener"><strong>100%</strong> recommend on Facebook</a> <span aria-hidden="true">·</span> 23 reviews</p>
       </div>
       <figure class="hero-photo">
         <picture>
@@ -100,47 +101,53 @@
         <p>Work for Perth homeowners and builders, from one splashback to a full bathroom renovation.</p>
       </div>
       <ul class="services">
-        <li>
+        <li id="bathroom-renovations">
           <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 25h38v4a9 9 0 0 1-9 9H14a9 9 0 0 1-9-9zM13 38v4M35 38v4M10 25V11a5 5 0 0 1 10 0"/><path class="hi" d="M16 11h8"/></svg>
           <h3>Complete Bathroom Renovations</h3>
           <p>Strip-out, waterproofing, tiling and fit-off, with one team managing the job from start to handover.</p>
           <a class="card-link" href="#gallery" data-show="bathrooms">See our bathrooms</a>
         </li>
-        <li>
+        <li id="floor-wall-tiling">
           <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 6h22v22H6zM34 6h8v22h-8zM6 34h22v8H6z"/><path class="hi" d="M34 34h8v8h-8z"/></svg>
           <h3>Floor &amp; Wall Tiling</h3>
           <p>Porcelain, ceramic and natural stone tiles, set out carefully and laid level.</p>
           <a class="card-link" href="#gallery" data-show="floors">See our floors</a>
         </li>
-        <li>
+        <li id="large-format-tiling">
           <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 6h36v36H6z"/><path class="hi" d="M17 23v-6h6M31 25v6h-6M17 17l14 14"/></svg>
           <h3>Large Format Tiling</h3>
           <p>Big tiles and fewer grout lines, for a clean, seamless look on floors and walls.</p>
           <a class="card-link" href="#gallery" data-show="large">See large format tiling</a>
         </li>
-        <li>
+        <li id="waterproofing">
           <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5s11 12 11 20a11 11 0 0 1-22 0C13 17 24 5 24 5z"/><path class="hi" d="M5 43h38"/></svg>
           <h3>Certified Waterproofing &amp; Screeding</h3>
           <p>Wet areas screeded with correct fall ratios &amp; certified waterproofing to Australian Standards &amp; NCC requirements.</p>
           <a class="card-link" href="#quote" data-service="Waterproofing &amp; Screeding">Get a waterproofing quote</a>
         </li>
-        <li>
+        <li id="splashbacks">
           <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 34h38v8H5zM5 6h38v20H5zM5 16h38M18 6v10M31 6v10"/><path class="hi" d="M24 16v10"/></svg>
           <h3>Splashbacks</h3>
           <p>Subway, mosaic and hexagon tiles for kitchens, sculleries and laundries.</p>
           <a class="card-link" href="#gallery" data-show="splashbacks">See our splashbacks</a>
         </li>
-        <li>
+        <li id="feature-walls">
           <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 6h36v36H6zM6 18h36M6 30h36M18 6v12M30 18v12M18 30v12"/><path class="hi" d="M30 6v12M18 18v12M30 30v12"/></svg>
           <h3>Feature Walls</h3>
           <p>Herringbone, mosaic and full-height tiled walls that make the room.</p>
           <a class="card-link" href="#gallery" data-show="walls">See our feature walls</a>
         </li>
-        <li>
+        <li id="outdoor-tiling">
           <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 22h38M9 22V9h30v13"/><path class="hi" d="M5 32c5-4 8 4 13 0s8 4 13 0 8 4 12 0M5 41c5-4 8 4 13 0s8 4 13 0 8 4 12 0"/></svg>
           <h3>Outdoor, Alfresco &amp; Pool Tiling</h3>
           <p>Alfresco areas, balconies and pool surrounds, tiled to handle Perth weather.</p>
           <a class="card-link" href="#gallery" data-show="outdoor">See our outdoor work</a>
+        </li>
+        <li id="commercial">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 42V8h20v34M28 18h12v24M4 42h40"/><path class="hi" d="M14 15h8M14 23h8M14 31h8M33 25h2M33 32h2"/></svg>
+          <h3>Commercial &amp; Builder Tiling</h3>
+          <p>Washrooms, wet areas and hotel bathrooms for builders and commercial clients, priced from plans and delivered to program. Recent work includes Crowne Plaza Hotel Perth.</p>
+          <a class="card-link" href="#gallery" data-show="commercial">See our commercial work</a>
         </li>
       </ul>
     </div>
@@ -161,6 +168,7 @@
         <button type="button" data-filter="splashbacks" aria-pressed="false">Splashbacks</button>
         <button type="button" data-filter="outdoor" aria-pressed="false">Outdoor</button>
         <button type="button" data-filter="kitchens" aria-pressed="false">Kitchens &amp; Laundries</button>
+        <button type="button" data-filter="commercial" aria-pressed="false">Commercial</button>
       </div>
       <p class="sr-only" id="gallery-status" role="status"></p>
       <!-- One card per job. data-photos lists that job's photos in order (the first is the cover); data-cat lists every category in them. To add a job, copy one <li> and change both. -->
@@ -171,7 +179,7 @@
         <li data-cat="bathrooms walls" data-photos="[{&quot;src&quot;: &quot;willetton-ensuite-herringbone&quot;, &quot;alt&quot;: &quot;Willetton: Ensuite with a green herringbone feature wall&quot;, &quot;cat&quot;: &quot;bathrooms walls&quot;}]"><button type="button"><picture><source type="image/avif" sizes="(min-width: 1240px) 310px, (min-width: 1040px) 25vw, (min-width: 640px) 33vw, 50vw" srcset="images/gallery/willetton-ensuite-herringbone-480.avif 480w, images/gallery/willetton-ensuite-herringbone-800.avif 800w"><img src="images/gallery/willetton-ensuite-herringbone-800.jpg" width="800" height="800" loading="lazy" decoding="async" alt="Willetton: Ensuite with a green herringbone feature wall"></picture><span class="count">1 photo</span><span class="cap"><strong>Willetton</strong>Ensuite with a green herringbone feature wall</span></button></li>
         <li data-cat="bathrooms floors walls kitchens splashbacks" data-photos="[{&quot;src&quot;: &quot;burns-beach-bathroom-freestanding-bath&quot;, &quot;alt&quot;: &quot;Burns Beach: Bathroom with freestanding bath and travertine-look floor&quot;, &quot;cat&quot;: &quot;bathrooms floors walls&quot;}, {&quot;src&quot;: &quot;burns-beach-bathroom-walk-in-shower&quot;, &quot;alt&quot;: &quot;Burns Beach: Walk-in shower with a sage subway tile wall&quot;, &quot;cat&quot;: &quot;bathrooms walls&quot;}, {&quot;src&quot;: &quot;burns-beach-laundry-splashback&quot;, &quot;alt&quot;: &quot;Burns Beach: Laundry with a sage subway tile splashback&quot;, &quot;cat&quot;: &quot;kitchens walls splashbacks&quot;}]"><button type="button"><picture><source type="image/avif" sizes="(min-width: 1240px) 310px, (min-width: 1040px) 25vw, (min-width: 640px) 33vw, 50vw" srcset="images/gallery/burns-beach-bathroom-freestanding-bath-480.avif 480w, images/gallery/burns-beach-bathroom-freestanding-bath-800.avif 800w"><img src="images/gallery/burns-beach-bathroom-freestanding-bath-800.jpg" width="800" height="800" loading="lazy" decoding="async" alt="Burns Beach: Bathroom with freestanding bath and travertine-look floor"></picture><span class="count">3 photos</span><span class="cap"><strong>Burns Beach</strong>Bathroom, shower and laundry in sage subway tile</span></button></li>
         <li data-cat="bathrooms floors large" data-photos="[{&quot;src&quot;: &quot;atwell-ensuite-double-vanity&quot;, &quot;alt&quot;: &quot;Atwell: Travertine-look ensuite with double vanity&quot;, &quot;cat&quot;: &quot;bathrooms floors large&quot;}, {&quot;src&quot;: &quot;atwell-ensuite-makeup-vanity&quot;, &quot;alt&quot;: &quot;Atwell: Ensuite with matching wall and floor tiles and a make-up vanity&quot;, &quot;cat&quot;: &quot;bathrooms floors large&quot;}, {&quot;src&quot;: &quot;atwell-ensuite-walk-in-shower&quot;, &quot;alt&quot;: &quot;Atwell: Walk-in shower with a tiled linear drain&quot;, &quot;cat&quot;: &quot;bathrooms large&quot;}]"><button type="button"><picture><source type="image/avif" sizes="(min-width: 1240px) 310px, (min-width: 1040px) 25vw, (min-width: 640px) 33vw, 50vw" srcset="images/gallery/atwell-ensuite-double-vanity-480.avif 480w, images/gallery/atwell-ensuite-double-vanity-800.avif 800w"><img src="images/gallery/atwell-ensuite-double-vanity-800.jpg" width="800" height="800" loading="lazy" decoding="async" alt="Atwell: Travertine-look ensuite with double vanity"></picture><span class="count">3 photos</span><span class="cap"><strong>Atwell</strong>Ensuite in travertine-look tile</span></button></li>
-        <li data-cat="bathrooms walls floors" data-photos="[{&quot;src&quot;: &quot;commercial-washroom-finger-tiles&quot;, &quot;alt&quot;: &quot;Crowne Plaza Hotel Perth: Washroom with a terracotta finger tile wall&quot;, &quot;cat&quot;: &quot;bathrooms walls&quot;}, {&quot;src&quot;: &quot;commercial-guest-suite-bathroom&quot;, &quot;alt&quot;: &quot;Crowne Plaza Hotel Perth: Guest suite bathroom with vertical brick-bond tiles&quot;, &quot;cat&quot;: &quot;bathrooms&quot;}, {&quot;src&quot;: &quot;commercial-washroom-cubicles&quot;, &quot;alt&quot;: &quot;Crowne Plaza Hotel Perth: Washroom floor and wall tiling&quot;, &quot;cat&quot;: &quot;bathrooms floors&quot;}]"><button type="button"><picture><source type="image/avif" sizes="(min-width: 1240px) 310px, (min-width: 1040px) 25vw, (min-width: 640px) 33vw, 50vw" srcset="images/gallery/commercial-washroom-finger-tiles-480.avif 480w, images/gallery/commercial-washroom-finger-tiles-800.avif 800w"><img src="images/gallery/commercial-washroom-finger-tiles-800.jpg" width="800" height="800" loading="lazy" decoding="async" alt="Crowne Plaza Hotel Perth: Washroom with a terracotta finger tile wall"></picture><span class="count">3 photos</span><span class="cap"><strong>Crowne Plaza Hotel Perth</strong>Hotel washrooms and guest suite bathrooms</span></button></li>
+        <li data-cat="bathrooms walls floors commercial" data-photos="[{&quot;src&quot;: &quot;commercial-washroom-finger-tiles&quot;, &quot;alt&quot;: &quot;Crowne Plaza Hotel Perth: Washroom with a terracotta finger tile wall&quot;, &quot;cat&quot;: &quot;bathrooms walls commercial&quot;}, {&quot;src&quot;: &quot;commercial-guest-suite-bathroom&quot;, &quot;alt&quot;: &quot;Crowne Plaza Hotel Perth: Guest suite bathroom with vertical brick-bond tiles&quot;, &quot;cat&quot;: &quot;bathrooms commercial&quot;}, {&quot;src&quot;: &quot;commercial-washroom-cubicles&quot;, &quot;alt&quot;: &quot;Crowne Plaza Hotel Perth: Washroom floor and wall tiling&quot;, &quot;cat&quot;: &quot;bathrooms floors commercial&quot;}]"><button type="button"><picture><source type="image/avif" sizes="(min-width: 1240px) 310px, (min-width: 1040px) 25vw, (min-width: 640px) 33vw, 50vw" srcset="images/gallery/commercial-washroom-finger-tiles-480.avif 480w, images/gallery/commercial-washroom-finger-tiles-800.avif 800w"><img src="images/gallery/commercial-washroom-finger-tiles-800.jpg" width="800" height="800" loading="lazy" decoding="async" alt="Crowne Plaza Hotel Perth: Washroom with a terracotta finger tile wall"></picture><span class="count">3 photos</span><span class="cap"><strong>Crowne Plaza Hotel Perth</strong>Hotel washrooms and guest suite bathrooms</span></button></li>
         <li data-cat="bathrooms floors" data-photos="[{&quot;src&quot;: &quot;highgate-bathroom-marble-look&quot;, &quot;alt&quot;: &quot;Highgate: Marble-look bathroom, tiled floor to ceiling&quot;, &quot;cat&quot;: &quot;bathrooms floors&quot;}]"><button type="button"><picture><source type="image/avif" sizes="(min-width: 1240px) 310px, (min-width: 1040px) 25vw, (min-width: 640px) 33vw, 50vw" srcset="images/gallery/highgate-bathroom-marble-look-480.avif 480w, images/gallery/highgate-bathroom-marble-look-800.avif 800w"><img src="images/gallery/highgate-bathroom-marble-look-800.jpg" width="800" height="800" loading="lazy" decoding="async" alt="Highgate: Marble-look bathroom, tiled floor to ceiling"></picture><span class="count">1 photo</span><span class="cap"><strong>Highgate</strong>Marble-look bathroom, tiled floor to ceiling</span></button></li>
         <li data-cat="bathrooms floors walls large kitchens" data-photos="[{&quot;src&quot;: &quot;breera-ensuite-blue-green-feature-wall&quot;, &quot;alt&quot;: &quot;Breera: Ensuite with blue-green feature walls (tiling stage)&quot;, &quot;cat&quot;: &quot;bathrooms floors walls&quot;}, {&quot;src&quot;: &quot;breera-ensuite-shower-wall&quot;, &quot;alt&quot;: &quot;Breera: Ensuite with a blue-green shower wall (tiling stage)&quot;, &quot;cat&quot;: &quot;bathrooms walls&quot;}, {&quot;src&quot;: &quot;breera-ensuite-concrete-look-shower&quot;, &quot;alt&quot;: &quot;Breera: Double shower with a full-width niche (tiling stage)&quot;, &quot;cat&quot;: &quot;bathrooms floors large&quot;}, {&quot;src&quot;: &quot;breera-ensuite-vertical-feature-tiles&quot;, &quot;alt&quot;: &quot;Breera: Blue-green tiles laid in a vertical brick bond (tiling stage)&quot;, &quot;cat&quot;: &quot;bathrooms walls&quot;}, {&quot;src&quot;: &quot;breera-laundry-subway-tiles&quot;, &quot;alt&quot;: &quot;Breera: Laundry with white subway tile walls (tiling stage)&quot;, &quot;cat&quot;: &quot;kitchens floors large&quot;}]"><button type="button"><picture><source type="image/avif" sizes="(min-width: 1240px) 310px, (min-width: 1040px) 25vw, (min-width: 640px) 33vw, 50vw" srcset="images/gallery/breera-ensuite-blue-green-feature-wall-480.avif 480w, images/gallery/breera-ensuite-blue-green-feature-wall-800.avif 800w"><img src="images/gallery/breera-ensuite-blue-green-feature-wall-800.jpg" width="800" height="800" loading="lazy" decoding="async" alt="Breera: Ensuite with blue-green feature walls (tiling stage)"></picture><span class="count">5 photos</span><span class="cap"><strong>Breera</strong>Ensuite with blue-green feature walls, plus the laundry</span></button></li>
         <li data-cat="bathrooms" data-photos="[{&quot;src&quot;: &quot;carramar-bathroom-shower-niche&quot;, &quot;alt&quot;: &quot;Carramar: Bathroom with a full-width shower niche&quot;, &quot;cat&quot;: &quot;bathrooms&quot;}]"><button type="button"><picture><source type="image/avif" sizes="(min-width: 1240px) 310px, (min-width: 1040px) 25vw, (min-width: 640px) 33vw, 50vw" srcset="images/gallery/carramar-bathroom-shower-niche-480.avif 480w, images/gallery/carramar-bathroom-shower-niche-800.avif 800w"><img src="images/gallery/carramar-bathroom-shower-niche-800.jpg" width="800" height="800" loading="lazy" decoding="async" alt="Carramar: Bathroom with a full-width shower niche"></picture><span class="count">1 photo</span><span class="cap"><strong>Carramar</strong>Bathroom with a full-width shower niche</span></button></li>
@@ -182,6 +190,62 @@
         <li data-cat="bathrooms floors" data-photos="[{&quot;src&quot;: &quot;breera-bathroom-floor-and-wall-tiling&quot;, &quot;alt&quot;: &quot;Breera: Bathroom with slate-look floor and white walls (tiling stage)&quot;, &quot;cat&quot;: &quot;bathrooms floors&quot;}, {&quot;src&quot;: &quot;breera-bathroom-slate-look-floor&quot;, &quot;alt&quot;: &quot;Breera: Bathroom floor and wall tiling (tiling stage)&quot;, &quot;cat&quot;: &quot;bathrooms floors&quot;}]"><button type="button"><picture><source type="image/avif" sizes="(min-width: 1240px) 310px, (min-width: 1040px) 25vw, (min-width: 640px) 33vw, 50vw" srcset="images/gallery/breera-bathroom-floor-and-wall-tiling-480.avif 480w, images/gallery/breera-bathroom-floor-and-wall-tiling-800.avif 800w"><img src="images/gallery/breera-bathroom-floor-and-wall-tiling-800.jpg" width="800" height="800" loading="lazy" decoding="async" alt="Breera: Bathroom with slate-look floor and white walls (tiling stage)"></picture><span class="count">2 photos</span><span class="cap"><strong>Breera</strong>Bathroom with a slate-look floor</span></button></li>
       </ul>
       <button class="btn btn-dark" id="gallery-more" type="button" hidden>Show all projects</button>
+    </div>
+  </section>
+
+  <section class="section section-process" id="process">
+    <div class="wrap process-grid">
+      <div class="process-intro">
+        <p class="eyebrow">How it works</p>
+        <h2>From first call to finished bathroom, without the stress</h2>
+        <p class="lead">Renovating while you live at home is a big deal. Here's exactly what happens, so there are no surprises along the way.</p>
+        <figure class="process-photo">
+          <img src="images/gallery/breera-ensuite-vertical-feature-tiles-800.jpg" width="800" height="800" loading="lazy" decoding="async" alt="Blue-green wall tiles being laid in a vertical brick bond in a Breera ensuite">
+          <figcaption>Breera ensuite, mid-tiling</figcaption>
+        </figure>
+        <blockquote class="process-quote">
+          <p>"During the work, Joel kept us well informed. We knew day by day, who would be coming and when."</p>
+          <footer>Peter McLoughlin, two bathroom renovations · Google review</footer>
+        </blockquote>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="step-num" aria-hidden="true">01</span>
+          <div>
+            <h3>Tell us about your job</h3>
+            <p>Call Joel or send the quote form, and add a few photos if you can. You'll be talking to the person who does the work, not a call centre.</p>
+            <span class="step-get">Free, no obligation</span>
+          </div>
+        </li>
+        <li>
+          <span class="step-num" aria-hidden="true">02</span>
+          <div>
+            <h3>Free measure &amp; detailed quote</h3>
+            <p>Joel comes out, measures up and talks you through tiles, layout and waterproofing. You get a detailed written quote, so you know exactly what's included before you commit.</p>
+            <span class="step-get">No hidden extras</span>
+          </div>
+        </li>
+        <li>
+          <span class="step-num" aria-hidden="true">03</span>
+          <div>
+            <h3>Planned and built properly</h3>
+            <p>Your job is scheduled day by day, so you always know who's coming and when. Wet areas are screeded to the correct fall and waterproofed to Australian Standards before a tile goes down. Floors and walkways are protected, and we clean up every day.</p>
+            <span class="step-get">Your home looked after</span>
+          </div>
+        </li>
+        <li>
+          <span class="step-num" aria-hidden="true">04</span>
+          <div>
+            <h3>Handover &amp; 10-year warranty</h3>
+            <p>We walk through the finished job with you before we call it done. Then you enjoy it, knowing our tiling is backed by a 10-year workmanship warranty.</p>
+            <span class="step-get">Peace of mind for years</span>
+          </div>
+        </li>
+      </ol>
+      <div class="process-cta">
+        <a class="btn" href="#quote">Book your free measure &amp; quote</a>
+        <p>or call Joel on <a href="tel:+61402665136">0402 665 136</a></p>
+      </div>
     </div>
   </section>
 
@@ -199,31 +263,137 @@
     </div>
   </section>
 
-  <section class="section" id="reviews">
+  <section class="section section-reviews" id="reviews">
     <div class="wrap">
       <div class="section-head">
         <h2>What our customers say</h2>
-        <p>Rated 4.6 out of 5 on Google, and 100% of Facebook reviewers recommend us. Here are a few of the reviews.</p>
+        <p>Real reviews from homeowners across Perth, in their own words.</p>
       </div>
-      <!-- Real Google reviews. To swap one, replace the quote and the name. Keep the wording exactly as the customer wrote it. -->
-      <div class="reviews">
-        <figure>
+      <div class="review-scores">
+        <a class="score" href="https://maps.google.com/maps?cid=9937182232321448324" target="_blank" rel="noopener">
+          <span class="score-big">4.6</span>
+          <span class="score-text"><span class="score-stars" aria-hidden="true">★★★★★</span>Google · 7 reviews</span>
+        </a>
+        <a class="score" href="https://www.facebook.com/moderntrendtiling/reviews" target="_blank" rel="noopener">
+          <span class="score-big">100%</span>
+          <span class="score-text"><span class="score-stars">Recommend us</span>Facebook · 16 reviews</span>
+        </a>
+      </div>
+      <!-- Customer reviews, copied word for word (… marks words left out of long reviews). Google = Google review; Facebook = Facebook recommendation; Customer review = from the old website, source not shown. -->
+      <div class="reviews" id="review-list">
+        <figure class="review">
           <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
-          <blockquote>They were professional, worked tirelessly and completed the job to a high standard. We have had multiple compliments from other trades on the great tiling work during fit off.</blockquote>
-          <figcaption><strong>Sheridan Crooke</strong> Ensuite renovation</figcaption>
+          <blockquote>His quote was impressive. Not only very competitive among the three quotes we got, but also the most detailed, so we knew exactly what we were signing up for. … Tarps and drop-sheets kept all our carpets and walkways clean and at the end of each day, they vacuumed up any mess created. … Our expectations were exceeded. We were so glad we went with Joel.</blockquote>
+          <figcaption><strong>Peter McLoughlin</strong><span class="review-job">Two bathroom renovations</span><span class="review-src src-google">Google review</span></figcaption>
         </figure>
-        <figure>
+        <figure class="review">
           <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
-          <blockquote>They took extra care with every step of the process, from ensuring proper fall in the showers to impeccable waterproofing, always taking the time to do things the right way.</blockquote>
-          <figcaption><strong>Debbie Ong</strong> Bathroom tiling</figcaption>
+          <blockquote>Joel and his team completed floor to ceiling tiling in our bathroom ensuite renovation, including adding a niche and mitring for all exposed edges. They were professional, worked tirelessly and completed the job to a high standard. We have had multiple compliments from other trades on the great tiling work during fit off. … We would definitely use him and his team again for future renovations!</blockquote>
+          <figcaption><strong>Sheridan Crooke</strong><span class="review-job">Ensuite renovation</span><span class="review-src src-google">Google review</span></figcaption>
         </figure>
-        <figure>
+        <figure class="review">
           <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
-          <blockquote>Tarps and drop-sheets kept all our carpets and walkways clean and at the end of each day, they vacuumed up any mess created. Overall, we were highly impressed.</blockquote>
-          <figcaption><strong>Peter McLoughlin</strong> Two bathroom renovations</figcaption>
+          <blockquote>They took extra care with every step of the process, from ensuring proper fall in the showers to impeccable waterproofing, always taking the time to do things the right way. … They even went above and beyond to fix issues left by a previous tiler, ensuring the shower floor would drain properly. … Joel and his team are a perfect example of what excellent craftsmanship and service should look like. Highly recommend!</blockquote>
+          <figcaption><strong>Debbie Ong</strong><span class="review-job">Bathroom tiling</span><span class="review-src src-google">Google review</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="recommends">Recommends us</div>
+          <blockquote>Joel and his team did an excellent job on our bathroom, laundry and kitchen renovation. Provided great advice on materials and colours to help us decide. Quality of tiles, grout and adhesive far exceeded every other quote we got. Workmanship was fantastic, work sites were left clean every day and the guys were friendly and helpful with all questions as they were working. Would recommend Joel and his team to anyone looking for quality, value and service.</blockquote>
+          <figcaption><strong>Dean Vdw</strong><span class="review-job">Bathroom, laundry &amp; kitchen renovation</span><span class="review-src src-facebook">Facebook</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>It was an absolute pleasure to work with Joel in the creation of our new bathrooms. He was professional, responsive to our queries and concerns, and gave us a great experience. We are thrilled with the finished products, and will most definitely use Joel in the future. Thank you for a job well done, Joel!</blockquote>
+          <figcaption><strong>Dee Hartung</strong><span class="review-job">Bathroom renovations</span><span class="review-src src-google">Google review</span></figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>Twice I have used Modern Trend Tiling and twice I have been left in awe with the quality of Joel’s Workmanship. I am so super happy with my ensuite. Thanks Joel and team!!!</blockquote>
+          <figcaption><strong>Megan Gummer</strong><span class="review-job">Ensuite</span><span class="review-src src-google">Google review</span></figcaption>
+        </figure>
+        <figure class="review" hidden>
+          <div class="recommends">Recommends us</div>
+          <blockquote>Joel is good at what he does – and he has the experience, skills and knowledge that enable him to do his job well. Reliable, respectful, competent. Joel and his Team provide excellence, taking a great deal of pride in all aspects of their work, valuing customer service and job satisfaction. I have and would continue to highly recommend Modern Trend Tiling.</blockquote>
+          <figcaption><strong>Di van der Woude</strong><span class="review-src src-facebook">Facebook</span></figcaption>
+        </figure>
+        <figure class="review" hidden>
+          
+          <blockquote>Joel, Josh &amp; team did an amazing job at our place. From organising a great team to rip up &amp; remove all our tiles &amp; relaying a new more modern tile. They were very professional, friendly, tidy, on time, hard working &amp; did an awesome job. Would highly recommend Joel for any tiling jobs.</blockquote>
+          <figcaption><strong>Michelle Symons</strong><span class="review-job">Tile removal &amp; relaying</span><span class="review-src">Customer review</span></figcaption>
+        </figure>
+        <figure class="review" hidden>
+          
+          <blockquote>Joel and his team finished our tiles last week and just WOW! Each tile is placed and levelled to perfection, and they spent the time they needed perfecting our job! His pricing was also the best we received! We love our floor probably a little too much thanks, guys!</blockquote>
+          <figcaption><strong>Audra Walker</strong><span class="review-job">Floor tiling</span><span class="review-src">Customer review</span></figcaption>
+        </figure>
+        <figure class="review" hidden>
+          <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>Joel is a very highly skilled, masterful tiler. I wish everyone was as professional as Joel. He is accommodating, friendly, we are beyond happy with his work.</blockquote>
+          <figcaption><strong>Jane</strong><span class="review-src src-google">Google review</span></figcaption>
+        </figure>
+        <figure class="review" hidden>
+          
+          <blockquote>Very very happy with Joel and his team our house looks fantastic. They went above and beyond for us. Excellent service very reliable would 100% recommend</blockquote>
+          <figcaption><strong>Hayley Hook</strong><span class="review-src">Customer review</span></figcaption>
+        </figure>
+        <figure class="review" hidden>
+          
+          <blockquote>Joel and his crew completed our laundry and bathroom renovation! Couldn’t fault it, very professional and not overpriced! Would highly recommend!</blockquote>
+          <figcaption><strong>Stacey Louise</strong><span class="review-job">Laundry &amp; bathroom renovation</span><span class="review-src">Customer review</span></figcaption>
+        </figure>
+        <figure class="review" hidden>
+          
+          <blockquote>We had our splashback retiled last week, and we are delighted with the results!! The young gentleman was very professional and had a wealth of knowledge. Would highly recommend to anyone and will use again for future work.</blockquote>
+          <figcaption><strong>Sonja Elliot</strong><span class="review-job">Splashback</span><span class="review-src">Customer review</span></figcaption>
+        </figure>
+        <figure class="review" hidden>
+          
+          <blockquote>No review needed. If you want the absolute best, professional, amazing job, look no further. Joel and his team are second to none. 100% recommended.</blockquote>
+          <figcaption><strong>Jack Barker</strong><span class="review-src">Customer review</span></figcaption>
+        </figure>
+        <figure class="review" hidden>
+          
+          <blockquote>They did a great job, reliable and friendly. Would definitely call them back for future tiling needs.</blockquote>
+          <figcaption><strong>Katrina Sobianina</strong><span class="review-src">Customer review</span></figcaption>
+        </figure>
+        <figure class="review" hidden>
+          
+          <blockquote>High quality work, completed in an efficient and timely manner. Would defiantly recommend!</blockquote>
+          <figcaption><strong>Alana van der Woude</strong><span class="review-src">Customer review</span></figcaption>
+        </figure>
+        <figure class="review" hidden>
+          
+          <blockquote>Excellent customer service and top quality work! highly recommend.</blockquote>
+          <figcaption><strong>Charyce Maree</strong><span class="review-src">Customer review</span></figcaption>
+        </figure>
+        <figure class="review" hidden>
+          
+          <blockquote>Great professional service and good music choices. Would highly recommend them!</blockquote>
+          <figcaption><strong>Sebastian Brodie</strong><span class="review-src">Customer review</span></figcaption>
+        </figure>
+        <figure class="review" hidden>
+          <div class="recommends">Recommends us</div>
+          <blockquote>Great workmanship a job well done and very tidy</blockquote>
+          <figcaption><strong>Joanne Jackson</strong><span class="review-src src-facebook">Facebook</span></figcaption>
+        </figure>
+        <figure class="review" hidden>
+          <div class="recommends">Recommends us</div>
+          <blockquote>Awesome job by Joel and his team. Will be getting him back to do our ensuite</blockquote>
+          <figcaption><strong>Jake Henry</strong><span class="review-src src-facebook">Facebook</span></figcaption>
+        </figure>
+        <figure class="review" hidden>
+          <div class="recommends">Recommends us</div>
+          <blockquote>Did an amazing job! We couldn’t be happier with the overall experience</blockquote>
+          <figcaption><strong>Nikki Davies</strong><span class="review-src src-facebook">Facebook</span></figcaption>
+        </figure>
+        <figure class="review" hidden>
+          <div class="recommends">Recommends us</div>
+          <blockquote>wouldnt trust another tradie to do the job</blockquote>
+          <figcaption><strong>Britney Marie</strong><span class="review-src src-facebook">Facebook</span></figcaption>
         </figure>
       </div>
-      <p class="review-links"><a href="https://maps.google.com/maps?cid=9937182232321448324" target="_blank" rel="noopener">Read all our Google reviews</a> <a href="https://www.facebook.com/moderntrendtiling/" target="_blank" rel="noopener">See us on Facebook</a></p>
+      <button class="btn btn-dark" id="reviews-more" type="button" aria-controls="review-list" aria-expanded="false">Show all 22 reviews</button>
+      <p class="review-links"><a href="https://maps.google.com/maps?cid=9937182232321448324" target="_blank" rel="noopener">Read our reviews on Google</a> <a href="https://www.facebook.com/moderntrendtiling/reviews" target="_blank" rel="noopener">See our Facebook reviews</a></p>
     </div>
   </section>
 
@@ -258,7 +428,7 @@
           </select></div>
         <div class="field wide"><label for="f-details">Project details <span class="opt">(optional)</span></label><textarea id="f-details" name="details" rows="5" aria-describedby="f-hint"></textarea><p class="hint" id="f-hint">Rough size, tile type if you know it, and when you'd like to start.</p></div>
         <div class="field wide"><label for="f-photos">Photos of the area <span class="opt">(optional)</span></label><input id="f-photos" name="photos" type="file" accept="image/*" multiple aria-describedby="f-photos-hint"><p class="hint" id="f-photos-hint">Up to 5 photos. They help us price smaller jobs without a visit.</p></div>
-        <div class="wide"><button class="btn" type="submit">Get a Free Quote</button><p class="form-status" id="form-status" role="status"></p></div>
+        <div class="wide"><button class="btn" type="submit">Get a Free Quote</button><p class="hint form-privacy">We only use your details to reply to your enquiry. See our <a href="privacy-policy/">privacy policy</a>.</p><p class="form-status" id="form-status" role="status"></p></div>
       </form>
     </div>
   </section>
@@ -277,7 +447,7 @@
       <p><a href="https://www.facebook.com/moderntrendtiling/" target="_blank" rel="noopener">Facebook</a> &nbsp; <a href="https://www.instagram.com/moderntrendtiling/" target="_blank" rel="noopener">Instagram</a></p>
     </div>
   </div>
-  <div class="wrap legal"><p>© <span id="year">2026</span> Modern Trend Tiling. All rights reserved.</p><p>ABN 46 371 138 278</p></div>
+  <div class="wrap legal"><p>© <span id="year">2026</span> Modern Trend Tiling. All rights reserved.</p><p>ABN 46 371 138 278 &nbsp;·&nbsp; <a href="privacy-policy/">Privacy policy</a></p></div>
 </footer>
 
 <dialog class="lightbox" id="lightbox" aria-label="Project photo">
@@ -286,6 +456,6 @@
   <figure><img id="lb-img" alt=""><figcaption><span id="lb-cap"></span><span id="lb-count"></span></figcaption></figure>
   <button class="lb-btn lb-next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
 </dialog>
-<script src="js/main.js?v=3" defer></script>
+<script src="js/main.js?v=4" defer></script>
 </body>
 </html>

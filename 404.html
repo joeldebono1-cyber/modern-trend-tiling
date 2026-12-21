@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en-AU"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page moved | Modern Trend Tiling</title>
+<meta name="robots" content="noindex">
+<script>
+/* Old pages that no longer exist go to the closest part of the new home page. */
+(function () {
+  var base = location.pathname.indexOf('/modern-trend-tiling/') === 0 ? '/modern-trend-tiling/' : '/';
+  var p = location.pathname.slice(base.length).toLowerCase();
+  var to = '';
+  if (/^post\//.test(p) || /blog/.test(p)) to = '';
+  else if (/commercial/.test(p)) to = '#commercial';
+  else if (/bathroom/.test(p)) to = '#bathroom-renovations';
+  else if (/waterproof/.test(p)) to = '#waterproofing';
+  else if (/kitchen|splash/.test(p)) to = '#splashbacks';
+  else if (/tile|tiling/.test(p)) to = '#services';
+  else if (/contact|quote/.test(p)) to = '#quote';
+  else if (/gallery/.test(p)) to = '#gallery';
+  else if (/testimonial|review/.test(p)) to = '#reviews';
+  location.replace(base + to);
+})();
+</script>
+</head><body><p>This page has moved. <a href="/">Go to Modern Trend Tiling</a>.</p></body></html>

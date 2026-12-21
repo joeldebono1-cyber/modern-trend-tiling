@@ -66,6 +66,16 @@
   });
   render();
 
+  /* Reviews: the first few show, the rest open with "Show all". */
+  const revMore = $('#reviews-more');
+  if (revMore) revMore.addEventListener('click', () => {
+    const hidden = $$('#review-list .review[hidden]');
+    hidden.forEach(r => { r.hidden = false; });
+    revMore.setAttribute('aria-expanded', 'true');
+    revMore.hidden = true;
+    if (hidden[0]) { hidden[0].tabIndex = -1; hidden[0].focus({ preventScroll: true }); }
+  });
+
   /* Lightbox. Steps through every photo of the job that was tapped, starting at its cover. */
   const box = $('#lightbox'), img = $('#lb-img');
   let list = [], at = 0;
