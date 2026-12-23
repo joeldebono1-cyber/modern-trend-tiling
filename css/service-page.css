@@ -1,0 +1,33 @@
+/* Extra styles for service pages. Loaded after styles.css. */
+.facts { display: grid; gap: var(--grout); padding: var(--grout); background: var(--grey); }
+.facts li { padding: 1.75rem 1.5rem; background: #fff; }
+.facts p { margin-top: .5rem; color: var(--muted); }
+.photo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem var(--grout); }
+.photo-grid img { width: 100%; aspect-ratio: 1; object-fit: cover; background: var(--grey); }
+.more-link { margin-top: 2rem; font-weight: 600; }
+.more-link a { text-decoration-color: var(--orange); text-decoration-thickness: 2px; }
+.split { display: grid; gap: 3rem; }
+.split p { margin-top: 1rem; max-width: 36rem; }
+.ticks { display: grid; gap: .6rem; margin-top: 1.25rem; }
+.ticks li { position: relative; padding-left: 1.75rem; }
+.ticks li::before { content: ""; position: absolute; left: 0; top: .4em; width: 16px; height: 16px; background: var(--orange); clip-path: polygon(14% 52%, 0 66%, 38% 100%, 100% 22%, 86% 8%, 38% 72%); }
+.section-dark .section-head p { color: var(--offwhite); }
+.after { margin-top: 2.75rem; }
+.faq-grid { display: grid; gap: 2rem; }
+.faq details { border-top: 1px solid #B9BDBB; }
+.faq details:last-child { border-bottom: 1px solid #B9BDBB; }
+.faq summary { padding: 1.1rem 0; font-weight: 600; font-size: 1.1rem; cursor: pointer; }
+.faq summary::marker { color: #B9540B; }
+.faq details p { padding-bottom: 1.4rem; max-width: 42rem; color: var(--muted); }
+.faq :focus-visible, .section-gallery :focus-visible { outline-color: var(--charcoal); }
+@media (min-width: 640px) {
+  .facts { grid-template-columns: 1fr 1fr; }
+  .photo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 900px) {
+  .facts { grid-template-columns: repeat(3, 1fr); }
+  .facts li { padding: 2.25rem 2rem; }
+  .split { grid-template-columns: 1fr 1fr; gap: clamp(3rem, 6vw, 6rem); }
+  .pillars.cost { grid-template-columns: repeat(3, 1fr); }
+  .faq-grid { grid-template-columns: 1fr 2fr; gap: 4rem; }
+}
