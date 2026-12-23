@@ -31,3 +31,8 @@
   .pillars.cost { grid-template-columns: repeat(3, 1fr); }
   .faq-grid { grid-template-columns: 1fr 2fr; gap: 4rem; }
 }
+
+.related { padding-block: 2.5rem; background: #fff; }
+.related h2 { font: 600 1.2rem/1.3 var(--body); }
+.related ul { display: flex; flex-wrap: wrap; gap: .25rem 2rem; margin-top: .75rem; }
+.related a { display: inline-block; padding-block: .5rem; text-decoration-color: var(--orange); text-decoration-thickness: 2px; }

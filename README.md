@@ -3,7 +3,8 @@
 Plain HTML, CSS and JavaScript. There is nothing to install or build.
 
 - `index.html`: all page content
-- `bathroom-renovations/index.html`: bathroom renovations service page (uses `css/service-page.css` and `js/page.js`)
+- `bathroom-renovations/index.html`: bathroom renovations service page
+- `tiling/`: floor, waterproofing, kitchen, pool and commercial pages (service pages use `css/service-page.css` and `js/page.js`)
 - `css/styles.css`: styles (brand colours are at the top)
 - `js/main.js`: menu, gallery, lightbox and quote form
 - `images/`: web-sized photos and the logo
@@ -17,6 +18,6 @@ Push this folder to a repository, then go to Settings > Pages and deploy from th
 
 ## Preview and going live
 The site is in preview mode: a `noindex` line near the top of `index.html` asks Google not to list it.
-The same line is in `bathroom-renovations/index.html`.
-Before going live, delete that line from both files, then connect moderntrendtiling.com.au under Settings > Pages > Custom domain.
+The same line, marked PREVIEW ONLY, is in every service page.
+Before going live, delete it from all of them, then connect moderntrendtiling.com.au under Settings > Pages > Custom domain.
 Connecting the domain replaces the current website.
