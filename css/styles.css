@@ -265,6 +265,11 @@ form .btn { width: 100%; }
   .gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.75rem var(--grout); }
   .pillars { grid-template-columns: repeat(4, 1fr); }
 }
+/* Small laptops and landscape tablets: keep the logo clear of the menu */
+@media (min-width: 1040px) and (max-width: 1179px) {
+  .site-nav { gap: 1rem; }
+  .brand-word { width: 170px; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; }

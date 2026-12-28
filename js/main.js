@@ -123,7 +123,6 @@
   /* Quote form */
   const form = $('#quote-form'), note = $('#form-status'), send = $('[type=submit]', form);
   const say = (text, error = false) => { note.textContent = text; note.classList.toggle('error', error); };
-  const photos = $('#f-photos'), MAX_PHOTOS = 5, MAX_MB = 25;
 
   // Gentle checks: only a field that is wrong gets a red border and a short note under it.
   const messages = {
@@ -134,12 +133,7 @@
   };
   const check = el => {
     const field = el.closest('.field');
-    let text = el.validity.valid ? '' : messages[el.name] || el.validationMessage;
-    if (el === photos) {
-      const files = [...photos.files];
-      if (files.length > MAX_PHOTOS) text = `Please choose up to ${MAX_PHOTOS} photos.`;
-      else if (files.some(f => f.size > MAX_MB * 1024 * 1024)) text = `Each photo needs to be under ${MAX_MB} MB.`;
-    }
+    const text = el.validity.valid ? '' : messages[el.name] || el.validationMessage;
     let note = $('.field-error', field);
     field.classList.toggle('bad', !!text);
     if (!text) { note?.remove(); el.removeAttribute('aria-invalid'); return true; }
@@ -158,7 +152,7 @@
   inputs.forEach(el => {
     // Clear a note as soon as it's fixed; never flag a field while someone is still typing in it.
     el.addEventListener('input', () => { if (el.closest('.field').classList.contains('bad')) check(el); });
-    el.addEventListener('change', () => { if (el.type === 'file' || el.closest('.field').classList.contains('bad')) check(el); });
+    el.addEventListener('change', () => { if (el.closest('.field').classList.contains('bad')) check(el); });
   });
 
   form.addEventListener('submit', async e => {
@@ -166,13 +160,12 @@
     const bad = inputs.filter(el => !check(el));
     if (bad.length) { bad[0].focus(); return; }
     const data = new FormData(form);
-    if (!photos.files.length) data.delete('photos');
 
     // Until a Formspree ID is added, open the visitor's email app with the details filled in.
     if (form.action.includes('YOUR_FORM_ID')) {
       const body = ['name', 'phone', 'email', 'suburb', 'service', 'details']
         .map(k => `${k[0].toUpperCase() + k.slice(1)}: ${data.get(k)}`).join('\n');
-      location.href = `mailto:moderntrendtiling@hotmail.com?subject=${encodeURIComponent('Quote request')}&body=${encodeURIComponent(body)}`;
+      location.href = `mailto:admin@moderntrendtiling.com.au?subject=${encodeURIComponent('Quote request')}&body=${encodeURIComponent(body)}`;
       say('Your email app should open with these details. Press send there to finish, or call 0402 665 136.');
       return;
     }
@@ -181,19 +174,10 @@
     say('Sending…');
     try {
       const post = body => fetch(form.action, { method: 'POST', body, headers: { Accept: 'application/json' } });
-      let res = await post(data), photosDropped = false;
-      // If the form service won't take the photos, still send the enquiry without them.
-      if (!res.ok && data.has('photos')) {
-        data.delete('photos');
-        data.set('note', 'The customer tried to attach photos, but they could not be sent.');
-        res = await post(data);
-        photosDropped = res.ok;
-      }
+      const res = await post(data);
       if (!res.ok) throw new Error(res.status);
       form.reset();
-      say(photosDropped
-        ? "Thanks, your request has been sent, but the photos didn't go through. Text them to 0402 665 136 if you'd like us to see them."
-        : "Thanks, your request has been sent. We'll be in touch to arrange a measure and quote.");
+      say("Thanks, your request has been sent. We'll be in touch to arrange a measure and quote.");
     } catch {
       say("Your request didn't send. Check your connection and try again, or call 0402 665 136.", true);
     } finally {

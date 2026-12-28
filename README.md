@@ -16,8 +16,6 @@ To use a different form, change the ID in the `<form>` tag in `index.html`.
 ## Publish with GitHub Pages
 Push this folder to a repository, then go to Settings > Pages and deploy from the `main` branch, root folder.
 
-## Preview and going live
-The site is in preview mode: a `noindex` line near the top of `index.html` asks Google not to list it.
-The same line, marked PREVIEW ONLY, is in every service page.
-Before going live, delete it from all of them, then connect moderntrendtiling.com.au under Settings > Pages > Custom domain.
-Connecting the domain replaces the current website.
+## Live site
+The site is live at moderntrendtiling.com.au. Anything pushed to `main` goes live.
+When you add a page, add its address to `sitemap.xml`.
