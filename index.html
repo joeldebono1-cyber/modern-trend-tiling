@@ -407,7 +407,7 @@
       <!-- FORMSPREE: quote requests go to the "Website quote requests" form in your Formspree account. -->
       <form id="quote-form" action="https://formspree.io/f/mvkrbjva" method="POST" enctype="multipart/form-data" novalidate>
         <input type="hidden" name="_subject" value="New quote request from the website">
-        <div class="trap" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+        <!-- Bot trap: a tick box, because browser autofill fills hidden text boxes and real enquiries then get marked as spam. --><div class="trap" aria-hidden="true"><label>Leave this unticked <input type="checkbox" name="_gotcha" value="1" tabindex="-1"></label></div>
         <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
         <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
         <div class="field"><label for="f-email">Email <span class="opt">(optional)</span></label><input id="f-email" name="email" type="email" autocomplete="email"></div>
