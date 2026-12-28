@@ -172,7 +172,7 @@
     if (form.action.includes('YOUR_FORM_ID')) {
       const body = ['name', 'phone', 'email', 'suburb', 'service', 'details']
         .map(k => `${k[0].toUpperCase() + k.slice(1)}: ${data.get(k)}`).join('\n');
-      location.href = `mailto:moderntrendtiling@hotmail.com?subject=${encodeURIComponent('Quote request')}&body=${encodeURIComponent(body)}`;
+      location.href = `mailto:admin@moderntrendtiling.com.au?subject=${encodeURIComponent('Quote request')}&body=${encodeURIComponent(body)}`;
       say('Your email app should open with these details. Press send there to finish, or call 0402 665 136.');
       return;
     }
