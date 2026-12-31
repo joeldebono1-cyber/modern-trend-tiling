@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="css/styles.css?v=5">
+<link rel="stylesheet" href="css/styles.css?v=6">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -83,7 +83,7 @@
           <a class="btn btn-ghost" href="#gallery">View Our Work</a>
         </div>
         <!-- Ratings: update the Google score, Facebook figure and total count when they change. -->
-        <p class="rating"><span class="rating-stars" aria-hidden="true">★★★★★</span> <a href="https://maps.google.com/maps?cid=9937182232321448324" target="_blank" rel="noopener"><strong>4.6</strong> on Google</a> <span aria-hidden="true">·</span> <a href="https://www.facebook.com/moderntrendtiling/reviews" target="_blank" rel="noopener"><strong>100%</strong> recommend on Facebook</a> <span aria-hidden="true">·</span> 23 reviews</p>
+        <p class="rating"><span class="rating-stars stars-45" aria-hidden="true">★★★★★</span> <a href="https://maps.google.com/maps?cid=9937182232321448324" target="_blank" rel="noopener"><strong>4.5</strong> on Google</a> <span aria-hidden="true">·</span> <a href="https://www.facebook.com/moderntrendtiling/reviews" target="_blank" rel="noopener"><strong>100%</strong> recommend on Facebook</a> <span aria-hidden="true">·</span> 24 reviews</p>
       </div>
       <figure class="hero-photo">
         <picture>
@@ -99,7 +99,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2>What we do</h2>
-        <p>Work for Perth homeowners and builders, from one splashback to a full bathroom renovation. Only need the tiling done? See <a href="tiling/bathroom-tiling-perth/">bathroom tiling</a> and <a href="post/tile-installation-cost-perth/">our tiling costs</a>.</p>
+        <p>Work for Perth homeowners and builders, from one splashback to a full bathroom renovation. Only need the tiling done? See <a href="tiling/bathroom-tiling-perth/">bathroom tiling</a> and <a href="post/tile-installation-cost-perth/">our tiling costs</a>. For washrooms and hotels, see <a href="bathroom-renovations/commercial-bathroom-renovations-perth/">commercial bathroom renovations</a>.</p>
       </div>
       <ul class="services">
         <li id="bathroom-renovations">
@@ -272,8 +272,8 @@
       </div>
       <div class="review-scores">
         <a class="score" href="https://maps.google.com/maps?cid=9937182232321448324" target="_blank" rel="noopener">
-          <span class="score-big">4.6</span>
-          <span class="score-text"><span class="score-stars" aria-hidden="true">★★★★★</span>Google · 7 reviews</span>
+          <span class="score-big">4.5</span>
+          <span class="score-text"><span class="score-stars stars-45" aria-hidden="true">★★★★★</span>Google · 8 reviews</span>
         </a>
         <a class="score" href="https://www.facebook.com/moderntrendtiling/reviews" target="_blank" rel="noopener">
           <span class="score-big">100%</span>
@@ -311,6 +311,11 @@
           <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
           <blockquote>Twice I have used Modern Trend Tiling and twice I have been left in awe with the quality of Joel’s Workmanship. I am so super happy with my ensuite. Thanks Joel and team!!!</blockquote>
           <figcaption><strong>Megan Gummer</strong><span class="review-job">Ensuite</span><span class="review-src src-google">Google review</span></figcaption>
+        </figure>
+        <figure class="review" hidden>
+          <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>Joel and his team are incredible at what they do! He’s professional and highly skilled, and organised the renovation of our ensuite perfectly. Highly recommend using Modern Trend Tiling 🥇</blockquote>
+          <figcaption><strong>Olivia Carrick</strong><span class="review-job">Ensuite renovation</span><span class="review-src src-google">Google review</span></figcaption>
         </figure>
         <figure class="review" hidden>
           <div class="recommends">Recommends us</div>
@@ -393,7 +398,7 @@
           <figcaption><strong>Britney Marie</strong><span class="review-src src-facebook">Facebook</span></figcaption>
         </figure>
       </div>
-      <button class="btn btn-dark" id="reviews-more" type="button" aria-controls="review-list" aria-expanded="false">Show all 22 reviews</button>
+      <button class="btn btn-dark" id="reviews-more" type="button" aria-controls="review-list" aria-expanded="false">Show all 23 reviews</button>
       <p class="review-links"><a href="https://maps.google.com/maps?cid=9937182232321448324" target="_blank" rel="noopener">Read our reviews on Google</a> <a href="https://www.facebook.com/moderntrendtiling/reviews" target="_blank" rel="noopener">See our Facebook reviews</a></p>
     </div>
   </section>
@@ -425,6 +430,7 @@
             <option>Feature Wall</option>
             <option>Outdoor, Alfresco or Pool Tiling</option>
             <option>Commercial Tiling</option>
+            <option>Commercial Bathroom Renovation</option>
             <option>Something else</option>
           </select></div>
         <div class="field wide"><label for="f-details">Project details <span class="opt">(optional)</span></label><textarea id="f-details" name="details" rows="5" aria-describedby="f-hint"></textarea><p class="hint" id="f-hint">Rough size, tile type if you know it, and when you'd like to start.</p></div>
@@ -456,6 +462,7 @@
   <figure><img id="lb-img" alt=""><figcaption><span id="lb-cap"></span><span id="lb-count"></span></figcaption></figure>
   <button class="lb-btn lb-next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
 </dialog>
-<script src="js/main.js?v=6" defer></script>
+<script src="js/main.js?v=7" defer></script>
+<script src="js/quote.js?v=1" defer></script>
 </body>
 </html>

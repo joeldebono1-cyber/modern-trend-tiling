@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="../css/styles.css?v=5">
-<link rel="stylesheet" href="../css/service-page.css?v=3">
+<link rel="stylesheet" href="../css/styles.css?v=6">
+<link rel="stylesheet" href="../css/service-page.css?v=4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -52,7 +52,7 @@
       <a href="../#why-us">Why us</a>
       <a href="../#reviews">Reviews</a>
       <a class="nav-phone" href="tel:+61402665136">0402 665 136</a>
-      <a class="btn btn-small" href="../#quote">Get a Free Quote</a>
+      <a class="btn btn-small" href="#quote">Get a Free Quote</a>
     </nav>
     <a class="icon-btn call-btn" href="tel:+61402665136" aria-label="Call 0402 665 136">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h4l1.6 4.6-2.3 1.7a12.5 12.5 0 0 0 5.9 5.9l1.7-2.3 4.6 1.6v4a1.8 1.8 0 0 1-2 1.8A16.7 16.7 0 0 1 3.200 5.500 1.800 1.800 0 0 1 5 3.500z"/></svg>
@@ -71,7 +71,7 @@
         <p>From strip-out to the last fitting, one team manages your bathroom from start to handover. You deal with Joel, the owner, the whole way through.</p>
         <p>Family run, with more than 20 years' experience in the trade and a 10 year workmanship warranty.</p>
         <div class="actions">
-          <a class="btn" href="../#quote">Get a Free Quote</a>
+          <a class="btn" href="#quote">Get a Free Quote</a>
           <a class="btn btn-ghost" href="tel:+61402665136">Call 0402 665 136</a>
         </div>
       </div>
@@ -153,7 +153,7 @@
         <li><h3>Fixtures and fittings</h3><p>Vanities, tapware, screens and baths vary widely in price. Your quote spells out who is supplying what.</p></li>
         <li><h3>Details</h3><p>Niches, mitred corners, linear drains and feature walls add labour, and are often what makes the room.</p></li>
       </ul>
-      <p class="after"><a class="btn" href="../#quote">Book your free measure &amp; quote</a></p>
+      <p class="after"><a class="btn" href="#quote">Book your free measure &amp; quote</a></p>
     </div>
   </section>
 
@@ -198,17 +198,41 @@
     </div>
   </section>
 
-  <section class="section section-quote">
-    <div class="wrap split">
-      <div>
-        <h2>Bathroom renovations across the Perth metro area</h2>
-        <p>We work north and south of the river and up into the hills. Recent bathrooms include Marmion, Burns Beach and Carramar in the north, Coogee, Atwell and Willetton in the south, Highgate near the city and Lesmurdie in the hills.</p>
-      </div>
-      <div>
+  <section class="section section-quote" id="quote">
+    <div class="wrap quote-grid">
+      <div class="quote-copy">
         <h2>Get a free quote</h2>
-        <p>Text Joel a few photos and a rough size, or call Monday to Friday, 7am to 5pm.</p>
+        <p>Tell us about the job and we'll be in touch to arrange a measure and quote.</p>
+        <p>Prefer to talk? Call Joel, Monday to Friday, 7am to 5pm. You can text him photos too.</p>
         <a class="big-phone" href="tel:+61402665136">0402 665 136</a>
-        <p><a class="btn" href="../#quote">Get a Free Quote</a></p>
+      </div>
+      <form id="quote-form" action="https://formspree.io/f/mvkrbjva" method="POST" novalidate>
+        <input type="hidden" name="_subject" value="New quote request from the website">
+        <!-- Bot trap: a tick box, because browser autofill fills hidden text boxes and real enquiries then get marked as spam. --><div class="trap" aria-hidden="true"><label>Leave this unticked <input type="checkbox" name="_gotcha" value="1" tabindex="-1"></label></div>
+        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+        <div class="field"><label for="f-email">Email <span class="opt">(optional)</span></label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+        <div class="field"><label for="f-suburb">Suburb <span class="opt">(optional)</span></label><input id="f-suburb" name="suburb" type="text" autocomplete="address-level2"></div>
+        <div class="field wide"><label for="f-service">Service needed</label>
+          <select id="f-service" name="service" required>
+            <option value="">Choose a service</option>
+            <option selected>Complete Bathroom Renovation</option>
+            <option>Floor &amp; Wall Tiling</option>
+            <option>Waterproofing &amp; Screeding</option>
+            <option>Large Format Tiling</option>
+            <option>Splashback</option>
+            <option>Feature Wall</option>
+            <option>Outdoor, Alfresco or Pool Tiling</option>
+            <option>Commercial Tiling</option>
+            <option>Commercial Bathroom Renovation</option>
+            <option>Something else</option>
+          </select></div>
+        <div class="field wide"><label for="f-details">Project details <span class="opt">(optional)</span></label><textarea id="f-details" name="details" rows="5" aria-describedby="f-hint"></textarea><p class="hint" id="f-hint">Rough size, tile type if you know it, and when you'd like to start.</p></div>
+        <div class="wide"><button class="btn" type="submit">Get a Free Quote</button><p class="hint form-privacy">We only use your details to reply to your enquiry. See our <a href="../privacy-policy/">privacy policy</a>.</p><p class="form-status" id="form-status" role="status"></p></div>
+      </form>
+      <div class="quote-area">
+        <h3>Bathroom renovations across the Perth metro area</h3>
+        <p>We work north and south of the river and up into the hills. Recent bathrooms include Marmion, Burns Beach and Carramar in the north, Coogee, Atwell and Willetton in the south, Highgate near the city and Lesmurdie in the hills.</p>
       </div>
     </div>
   </section>
@@ -224,6 +248,7 @@
         <li><a href="../tiling/kitchen-tiling-perth/">Kitchen tiling and splashbacks</a></li>
         <li><a href="../tiling/pool-alfresco-tiling-perth/">Pool and alfresco tiling</a></li>
         <li><a href="../tiling/commercial-tiling-perth/">Commercial tiling</a></li>
+        <li><a href="../bathroom-renovations/commercial-bathroom-renovations-perth/">Commercial bathroom renovations</a></li>
         <li><a href="../post/tile-installation-cost-perth/">Tiling costs</a></li>
       </ul>
     </div>
@@ -245,5 +270,6 @@
   <div class="wrap legal"><p>© <span id="year">2026</span> Modern Trend Tiling. All rights reserved.</p><p>ABN 46 371 138 278 &nbsp;·&nbsp; <a href="../privacy-policy/">Privacy policy</a></p></div>
 </footer>
 <script src="../js/page.js?v=1" defer></script>
+<script src="../js/quote.js?v=1" defer></script>
 </body>
 </html>

@@ -18,7 +18,8 @@
   else if (/contact|quote/.test(p)) to = '#quote';
   else if (/gallery/.test(p)) to = '#gallery';
   else if (/testimonial|review/.test(p)) to = '#reviews';
-  location.replace(base + to);
+  try { if (document.referrer) sessionStorage.setItem("mtt_ref", document.referrer); } catch (e) {}
+  location.replace(base + location.search + to);
 })();
 </script>
 </head><body><p>This page has moved. <a href="/">Go to Modern Trend Tiling</a>.</p></body></html>
